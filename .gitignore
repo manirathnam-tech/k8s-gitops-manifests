@@ -1,0 +1,10 @@
+# Python virtual environments and cache
+venv/
+__pycache__/
+*.pyc
+
+# Local environments and secrets
+.env
+
+# Dynamic cloning sandbox used by the webhook
+sandbox/
